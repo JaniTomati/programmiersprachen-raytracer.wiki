@@ -6,7 +6,8 @@ Welcome to the programmiersprachen-raytracer Wiki!
 
 # Ray-Tracer FAQ:
 
-> Hättet ihr nicht schon früher anfangen können? 
+> Hättet ihr nicht schon früher anfangen können? <
+
 Ja, aber wir sind schlechte Menschen und selber Schuld. 
 
 Liebe Grüße
