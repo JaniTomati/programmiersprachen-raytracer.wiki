@@ -8,9 +8,10 @@ Welcome to the programmiersprachen-raytracer Wiki!
 
 > Hättet ihr nicht schon früher anfangen können?
 
-Ja, aber wir sind schlechte Menschen und selber Schuld. `\_(ツ)_/¯`
+Ja, aber wir sind schlechte Menschen und selber Schuld. `¯\_(ツ)_/¯`
 
 Liebe Grüße
+
 Jana :-)
 
 
